@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>嘉灼叶华 · AI 应用与后端开发</title>
+<meta name="description" content="嘉灼叶华的个人主页。探索多智能体协作、知识库检索、后端服务和自动化测试，分享 Agent-Hive、RAGForge、AgentOps 等开源项目。">
+<link rel="canonical" href="https://yingjiacheng7651010.github.io/">
+<link rel="icon" type="image/svg+xml" href="cat.svg">
+<link rel="preload" href="fonts/han.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{let t=localStorage.getItem('palette');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.3 23.3c.58.11.79-.25.79-.56v-2.14c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.78 2.72 1.27 3.38.97.11-.75.4-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19A11.14 11.14 0 0 1 12 6.29c.98 0 1.97.13 2.91.39 2.22-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.11 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.15v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="folder" viewBox="0 0 24 20"><path fill="currentColor" fill-rule="evenodd" d="M1 1h9v2h2v1h11v15H1zm2 2v4h18V6H11V5H9V3zm0 6v8h18V9z"/></symbol>
+<symbol id="person" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M8 2h8v2h2v7h-2v2H8v-2H6V4h2zm1 2v2H8v4h2v1h4v-1h2V6h-1V4zM5 14h14v2h2v2h1v4H2v-4h1v-2h2zm1 2v2H4v2h16v-2h-2v-2z"/></symbol>
+</defs></svg>
+<a href="#projects" class="skip">跳至项目</a>
+<main id="home">
+<header>
+<a class="brand" href="#home"><img src="cat.svg" alt="" width="36" height="26">嘉灼叶华</a>
+<nav aria-label="主导航">
+<a href="#home" aria-current="location">首页</a>
+<a href="#projects">项目</a>
+<a href="#about">关于</a>
+</nav>
+<button type="button" id="theme" aria-label="切换深浅色">
+<svg class="moon" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M9 2h5v2h-3v7h2v2h2v1h5v-2h2v5h-2v2h-2v2H7v-2H5v-2H3V7h2V5h2V3h2zM8 6H7v2H5v8h2v2h2v1h8v-2h2v-1h-6v-1h-2v-2H9V6zM18 2h2v2h2v2h-2v2h-2V6h-2V4h2z"/></svg>
+<svg class="sun" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M11 0h2v4h-2zM0 11h4v2H0zm20 0h4v2h-4zM11 20h2v4h-2zM3 3h3v3H3zm15 0h3v3h-3zM3 18h3v3H3zm15 0h3v3h-3zM8 6h8v2h2v8h-2v2H8v-2H6V8h2zm1 2v1H8v6h1v1h6v-1h1V9h-1V8z"/></svg>
+</button>
+</header>
+<section class="hero" aria-labelledby="name">
+<div class="intro">
+<p class="hello">你好，我是</p>
+<h1 id="name">嘉灼叶华<span class="cursor" aria-hidden="true"></span></h1>
+<p class="bio">我做 AI 应用和后端开发，喜欢把复杂的工作拆成小任务，交给智能体协作完成，再用测试验证结果。</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/Yingjiacheng7651010"><svg><use href="#github"/></svg>GitHub</a>
+<a class="btn" href="#projects"><svg><use href="#folder"/></svg>查看项目</a>
+</div>
+</div>
+<img class="desk" width="464" height="296" src="desk.svg" alt="一只黑猫趴在笑脸电脑上，旁边放着绿植、书和一杯热咖啡">
+</section>
+<section id="projects">
+<div class="section-head">
+<h2><svg><use href="#folder"/></svg><span id="projectTitle">精选项目</span></h2><span class="rule"></span>
+<button id="showall" aria-controls="grid" aria-expanded="false">全部项目 (6)</button>
+</div>
+<div id="grid"></div>
+<noscript><a href="https://github.com/Yingjiacheng7651010?tab=repositories">在 GitHub 查看全部项目</a></noscript>
+</section>
+<section id="about">
+<div class="section-head"><h2><svg><use href="#person"/></svg>关于我</h2><span class="rule"></span></div>
+<div class="about-body">
+<div><h3>从「答对了吗」开始</h3>
+<p>做知识库问答时，我最关心两个问题。答案出自哪一段原文？改了检索方式之后，哪些问题答得更好了？</p>
+<p>我在 RAGForge 里保留引用来源，又在 AgentOps 里用固定题集记录每一步工具调用。遇到答错的题，就能沿着记录回到出错的那一步。</p></div>
+<dl><dt>常用语言</dt><dd>Python · Java · SQL</dd><dt>应用开发</dt><dd>FastAPI · LangGraph · Spring Boot</dd><dt>检索与测试</dt><dd>Milvus · Elasticsearch · pytest</dd></dl>
+</div>
+</section>
+<footer><a href="#home"><img src="cat.svg" alt="" width="25" height="19">嘉灼叶华</a><span>设计参考 <a href="https://github.com/xinrui-z/xinrui-z.github.io">Xinrui Zhou</a></span><a href="https://github.com/Yingjiacheng7651010">GitHub</a></footer>
+</main>
+<dialog id="detail" aria-labelledby="projectName"><div class="dialog-head"><span>项目详情</span><form method="dialog"><button aria-label="关闭详情" autofocus>×</button></form></div>
+<div class="content"><img id="projectIcon" width="54" height="54" alt=""><h2 id="projectName"></h2><p id="description"></p><ul id="features"></ul><div class="stack" id="tools"></div><a class="btn primary" id="repo"><svg><use href="#github"/></svg>查看源码</a></div></dialog>
+</body></html>
